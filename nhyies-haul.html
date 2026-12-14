@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NHYIES HAUL</title>
+<meta name="claude:search" content="Online clothing shop storefront for NHYIES HAUL selling tops and two-piece sets. Shoppers browse a two-column product grid, add items to a bag and order via WhatsApp. A PIN-protected owner panel edits names, images, prices, sale prices and stock. Pink, white and burgundy boutique look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f4;--card:#f3ece5;--pink:#ead0d5;--ink:#2a1218;--mut:#8b7379;--line:#e8dfd7;--btn:#4a0f22;--btnt:#fff;--wine:#4a0f22;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16090e;--card:#2a1319;--ink:#f6e9ec;--mut:#b89aa3;--line:#3d2229;--btn:#ead0d5;--btnt:#2a1218;--wine:#ead0d5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16090e;--card:#2a1319;--ink:#f6e9ec;--mut:#b89aa3;--line:#3d2229;--btn:#ead0d5;--btnt:#2a1218;--wine:#ead0d5;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Jost,"Helvetica Neue",Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.logo,.pic{font-family:"Cormorant Garamond",Georgia,serif}
+button{font:inherit;cursor:pointer;border-radius:0;-webkit-appearance:none;appearance:none}
+#splash{position:fixed;inset:0;z-index:99;background:#4a0f22;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f6e9ec;text-align:center;transition:transform 1.1s cubic-bezier(.77,0,.18,1);cursor:pointer}
+#splash.out{transform:translateY(-100%)}
+#splash small{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:#ead0d5;opacity:0;animation:up 1.2s .4s forwards}
+#splash h1{font-size:clamp(38px,10vw,84px);letter-spacing:.14em;margin:.35em 0 .2em;font-weight:400;opacity:0;animation:up 1.4s 1s forwards}
+#splash .ln{width:0;height:1px;background:#ead0d5;animation:w 1.4s 1.6s forwards}
+#splash p{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:22px;color:#ead0d5;margin:18px 0 0;opacity:0;animation:up 1.2s 2.2s forwards}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes w{to{width:90px}}
+.ann{background:#4a0f22;color:#ead0d5;display:flex;justify-content:space-between;align-items:center;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;padding:9px 18px}.ann button{background:none;border:0;color:#ead0d5;font:inherit;letter-spacing:.22em;text-transform:uppercase;padding:0;border-bottom:1px solid #ead0d5}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px 20px;padding-top:calc(16px + env(safe-area-inset-top,0px))}
+.hl{font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--mut)}
+.logo{font-size:clamp(20px,5vw,28px);letter-spacing:.3em;color:var(--wine);font-weight:500;text-align:center;padding-left:.3em}
+.bag{justify-self:end;background:none;border:0;border-bottom:1px solid var(--wine);color:var(--wine);padding:3px 0;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase}
+.hero{background:#f6efe8;color:#4a0f22;text-align:center;padding:64px 20px 58px;border-bottom:1px solid var(--pink)}
+.hero p{margin:0;font-size:10.5px;letter-spacing:.4em;text-transform:uppercase}
+.hero h2{margin:16px 0 0;font-size:clamp(32px,8vw,58px);font-weight:400;line-height:1.08}
+.hero em{font-weight:400}
+main{max-width:980px;margin:0 auto;padding:44px 14px 50px}
+main:before{content:"New Arrivals";display:block;text-align:center;font:italic 400 26px "Cormorant Garamond",Georgia,serif;color:var(--wine);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 14px}
+.card{display:flex;flex-direction:column}.card.in{animation:up .9s both}
+.pic{aspect-ratio:3/4;background:var(--card);display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:300;color:#4a0f22;opacity:.95;position:relative;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.card:hover .pic img{transform:scale(1.05)}
+.tag{position:absolute;top:10px;left:10px;background:var(--bg);color:var(--wine);font:400 9.5px Jost,Arial;padding:5px 9px;letter-spacing:.22em}
+.tag.so{left:auto;right:10px;background:#2a1218;color:#fff}
+.info{padding:14px 2px 0;display:flex;flex-direction:column;gap:7px;flex:1}
+.nm{font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.5}
+.pr{font-size:14px;letter-spacing:.06em}.pr b{font-weight:400;color:var(--wine)}.pr s{color:var(--mut);font-size:12.5px;margin-left:8px}
+.low{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.add{margin-top:auto;width:100%;border-radius:0;background:var(--btn);border:1px solid var(--btn);color:var(--btnt);padding:14px 10px;font-size:10.5px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;transition:.3s}
+.add:hover:not(:disabled){background:transparent;color:var(--btn)}.add:disabled{opacity:.35;cursor:not-allowed}
+footer{text-align:center;padding:44px 12px 46px;color:var(--mut);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;border-top:1px solid var(--line)}
+footer .logo{font-size:20px;margin-bottom:10px}
+footer button{background:none;border:0;color:var(--mut);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:14px;opacity:.6}
+.cr{display:grid;grid-template-columns:36px 1fr 62px auto auto;gap:6px;align-items:center;margin-top:8px}.cr input[type=color]{height:36px;padding:2px}.cr .up{margin:0;padding:10px 8px;border:1px solid var(--line);cursor:pointer;font-size:9px;letter-spacing:.14em;text-align:center;white-space:nowrap}.cr .del{margin:0;font-size:18px;text-decoration:none}.dot.off{opacity:.3}
+.sw{display:flex;align-items:center;gap:8px}.sw span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-left:4px}.dot{width:20px;height:20px;border-radius:50%;border:1px solid var(--line);padding:0;outline-offset:3px;-webkit-appearance:none}.dot.on{outline:1px solid var(--ink)}
+.ov{position:fixed;inset:0;background:rgba(42,18,24,.45);z-index:50;display:none;justify-content:flex-end}
+.ov.on{display:flex}
+.panel{background:var(--bg);width:min(460px,100%);height:100%;overflow:auto;padding:24px;padding-top:calc(24px + env(safe-area-inset-top,0px));animation:sl .4s}
+@keyframes sl{from{transform:translateX(40px);opacity:0}}
+.panel h3{font-size:26px;font-weight:400;font-style:italic;color:var(--wine);margin:0 0 20px;display:flex;justify-content:space-between;align-items:center}
+.x{background:none;border:0;font-size:28px;color:var(--wine);font-weight:200}
+.row{display:flex;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.row .t{flex:1;font-size:12px;letter-spacing:.1em;text-transform:uppercase;line-height:1.6}.row small{color:var(--mut);letter-spacing:.06em}
+.q button{width:28px;height:28px;border:1px solid var(--line);background:none;color:var(--ink)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin:22px 0}.tot b{font:400 24px "Cormorant Garamond",Georgia,serif;color:var(--wine);letter-spacing:0}
+.btn{background:var(--btn);color:var(--btnt);border:0;padding:15px 18px;width:100%;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;text-align:center;text-decoration:none;display:block}
+input,select{width:100%;padding:10px 11px;border:1px solid var(--line);border-radius:0;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+label{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);display:block;margin-bottom:5px}
+.ed{border:1px solid var(--line);padding:14px;margin-bottom:14px}
+.f2{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.eh{display:flex;gap:12px;align-items:center}
+.th{width:54px;height:72px;object-fit:cover;background:var(--card);flex:none}
+.del{background:none;border:0;color:var(--mut);font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:underline;margin-top:10px}
+.empty{color:var(--mut);text-align:center;padding:40px 0;font:italic 20px "Cormorant Garamond",Georgia,serif}
+@media(min-width:700px){.grid{gap:48px 26px}.nm{font-size:12.5px}}
+</style>
+</head>
+<body>
+<div id="splash"><small>Welcome to</small><h1>NHYIES HAUL</h1><div class="ln"></div><p>Happy shopping. Find something cute &amp; classy.</p></div>
+
+<div class="ann"><span>New Arrivals</span><button id="ownerBtn">Owner login</button></div>
+<header><span class="hl">Shop</span><div class="logo">NHYIES HAUL</div><button class="bag" id="bagBtn">Bag (0)</button></header>
+<section class="hero"><p>The Collection</p><h2>Soft, sharp<br><em>&amp; unmistakably you</em></h2></section>
+<main><div class="grid" id="grid"></div></main>
+<footer><div class="logo">NHYIES HAUL</div></footer>
+
+<div class="ov" id="cartOv"><div class="panel" id="cartP"></div></div>
+<div class="ov" id="ownOv"><div class="panel" id="ownP"></div></div>
+
+<script>
+const KEY="nhyies_v1";
+let D;
+const ph=n=>`data:image/svg+xml,`;
+function seed(){return{pin:"1234",wa:"233000000000",items:[
+{id:1,name:"Black Basic Top",price:80,sale:0,stock:12,img:""},
+{id:2,name:"Black Halter Neck Top",price:95,sale:75,stock:8,img:""},
+{id:3,name:"Pink Ribbed Two-Piece Set",price:180,sale:150,stock:5,img:""},
+{id:4,name:"White Satin Two-Piece Set",price:200,sale:0,stock:3,img:""},
+{id:5,name:"Burgundy Corset Top",price:110,sale:0,stock:10,img:""},
+{id:6,name:"Blush Crop Cami",price:70,sale:55,stock:0,img:""}]}}
+try{D=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!D||!D.items)D=seed();
+const PAL=[{n:"Black",h:"#1a1a1a"},{n:"White",h:"#f4efe9"},{n:"Pink",h:"#e8b4c0"},{n:"Burgundy",h:"#5a1428"}];
+const dc=nm=>{const f=PAL.findIndex(c=>nm.toLowerCase().includes(c.n.toLowerCase()));return f<0?[PAL[0],PAL[2],PAL[3]]:[PAL[f],...PAL.filter((_,k)=>k!=f).slice(0,2)]};
+D.items.forEach(i=>{if(!i.colors)i.colors=dc(i.name).map(c=>({...c}));if(i.colors.some(c=>c.stock==null)){const n=i.colors.length,b=Math.floor((i.stock||0)/n);i.colors.forEach((c,k)=>{c.stock=b+(k==0?(i.stock||0)-b*n:0);c.img=c.img||""})}});
+let cart={},sel={},shown=0;const tq=id=>Object.keys(cart).filter(k=>k.split("|")[0]==id).reduce((a,k)=>a+cart[k],0);function pick(id,k){sel[id]=k;shop()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){alert&&0}};
+const $=id=>document.getElementById(id);
+const money=n=>"GH₵"+Number(n).toFixed(2).replace(/\.00$/,"");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ts=i=>i.colors.reduce((a,c)=>a+(+c.stock||0),0);
+const eff=i=>i.sale>0&&i.sale<i.price?i.sale:i.price;
+
+function shop(){
+$("grid").innerHTML=D.items.map((i,k)=>{
+const ci=sel[i.id]||0,cc=i.colors[ci]||{},sale=eff(i)<i.price,st=+cc.stock||0,so=st<=0,im=cc.img||i.img;
+return `<div class="card${shown?'':' in'}" style="animation-delay:${k*.07}s"><div class="pic">${im?`<img src="${im}" alt="${esc(i.name)}">`:esc(i.name[0]||"N")}${sale?'<span class="tag">SALE</span>':""}${so?'<span class="tag so">SOLD OUT</span>':""}</div>
+<div class="info"><div class="nm">${esc(i.name)}</div><div class="sw">${i.colors.map((c,k)=>`<button class="dot${(sel[i.id]||0)==k?' on':''}${(+c.stock||0)<=0?' off':''}" title="${esc(c.n)}" style="background:${esc(c.h)}" onclick="pick(${i.id},${k})"></button>`).join("")}<span>${esc((i.colors[sel[i.id]||0]||{}).n||"")}</span></div><div class="pr"><b>${money(eff(i))}</b>${sale?`<s>${money(i.price)}</s>`:""}</div>${st>0&&st<=3?`<div class="low">Only ${st} left</div>`:""}
+<button class="add" ${so?"disabled":""} onclick="addC(${i.id})">${so?"Sold out":"Add to bag"}</button></div></div>`}).join("");
+const n=Object.values(cart).reduce((a,b)=>a+b,0);$("bagBtn").textContent=`Bag (${n})`;shown=1}
+
+function addC(id){const i=D.items.find(x=>x.id==id);if(!i)return;const k=id+"|"+(sel[id]||0);const cq=cart[k]||0;if(cq<(+(i.colors[sel[id]||0]||{}).stock||0))cart[k]=cq+1;shop();$("bagBtn").animate([{transform:"scale(1.15)"},{transform:"scale(1)"}],200)}
+function chg(k,d){const id=k.split("|")[0],i=D.items.find(x=>x.id==id);if(d>0&&(cart[k]||0)>=(+(i.colors[k.split("|")[1]]||{}).stock||0))return;cart[k]=Math.max(0,(cart[k]||0)+d);if(!cart[k])delete cart[k];shop();cartView()}
+function cartView(){
+const ids=Object.keys(cart).filter(k=>D.items.find(x=>x.id==k.split("|")[0]));
+let tot=0,msg="Hi NHYIES HAUL, I’d like to order:%0A";
+const rows=ids.map(id=>{const [iid,ci]=id.split("|"),i=D.items.find(x=>x.id==iid),cn=(i.colors[ci]||{}).n||"",q=cart[id],s=eff(i)*q;tot+=s;msg+=`• ${encodeURIComponent(i.name+(cn?" ("+cn+")":""))} x${q} - ${encodeURIComponent(money(s))}%0A`;
+return `<div class="row"><div class="t">${esc(i.name)}<br><small>${cn?esc(cn)+" · ":""}${money(eff(i))}</small></div><div class="q"><button onclick="chg('${id}',-1)">−</button> ${q} <button onclick="chg('${id}',1)">+</button></div></div>`}).join("");
+msg+=`Total: ${encodeURIComponent(money(tot))}`;
+$("cartP").innerHTML=`<h3>Your bag <button class="x" onclick="closeO()">×</button></h3>${rows||'<div class="empty">Your bag is empty ♡</div>'}${ids.length?`<div class="tot"><span>Total</span><b>${money(tot)}</b></div><a class="btn" id="wa" href="https://wa.me/${D.wa}?text=${msg}" target="_blank" rel="noopener">Order on WhatsApp</a>`:""}`;
+const w=$("wa");if(w)w.onclick=()=>{ids.forEach(id=>{const i=D.items.find(x=>x.id==id.split("|")[0]),c=i.colors[id.split("|")[1]];if(c)c.stock=Math.max(0,(+c.stock||0)-cart[id])});cart={};save();setTimeout(()=>{closeO();shop()},400)}}
+function closeO(){$("cartOv").classList.remove("on");$("ownOv").classList.remove("on")}
+$("bagBtn").onclick=()=>{cartView();$("cartOv").classList.add("on")};
+[$("cartOv"),$("ownOv")].forEach(o=>o.onclick=e=>{if(e.target===o)closeO()});
+
+$("ownerBtn").onclick=()=>{$("ownP").innerHTML=`<h3>Owner login <button class="x" onclick="closeO()">×</button></h3><label>Enter your PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="PIN"><button class="btn" style="margin-top:12px" id="go">Enter</button><p id="pe" style="color:var(--wine);font-size:13px"></p>`;$("ownOv").classList.add("on");
+$("go").onclick=()=>{$("pin").value===D.pin?owner():$("pe").textContent="Wrong PIN, try again."}};
+
+function owner(){
+$("ownP").innerHTML=`<h3>Owner panel <button class="x" onclick="closeO()">×</button></h3>
+<button class="btn" onclick="newItem()">+ Add new item</button><div style="height:14px"></div>
+${D.items.map(i=>`<div class="ed"><div class="eh"><img class="th" src="${i.img||'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22/%3E'}" alt=""><div style="flex:1"><label>Name</label><input value="${esc(i.name)}" onchange="up(${i.id},'name',this.value)"></div></div>
+<div class="f2"><div><label>Price (GH₵)</label><input type="number" min="0" value="${i.price}" onchange="up(${i.id},'price',+this.value)"></div><div><label>Sale price (0 = none)</label><input type="number" min="0" value="${i.sale}" onchange="up(${i.id},'sale',+this.value)"></div><div><label>Total stock</label><input value="${ts(i)}" disabled></div></div>
+<label style="margin-top:14px">Colours · name · stock · photo</label>${i.colors.map((c,k)=>`<div class="cr"><input type="color" value="${/^#[0-9a-f]{6}$/i.test(c.h)?c.h:'#cccccc'}" onchange="cu(${i.id},${k},'h',this.value)"><input value="${esc(c.n)}" placeholder="Colour name" onchange="cu(${i.id},${k},'n',this.value)"><input type="number" min="0" value="${+c.stock||0}" onchange="cu(${i.id},${k},'stock',+this.value)"><label class="up">${c.img?'PHOTO ✓':'PHOTO'}<input type="file" accept="image/*" hidden onchange="cpic(${i.id},${k},this)"></label><button class="del" onclick="cd(${i.id},${k})">×</button></div>`).join("")}<button class="del" onclick="ca(${i.id})">+ Add colour</button><div style="margin-top:8px"><label>Main picture (shown when a colour has no photo)</label><input type="file" accept="image/*" onchange="pic(${i.id},this)"></div><button class="del" onclick="rm(${i.id})">Delete item</button></div>`).join("")}
+<div class="ed"><label>WhatsApp number for orders (with country code, no +)</label><input value="${D.wa}" onchange="D.wa=this.value.replace(/\\D/g,'');save()"><div style="height:8px"></div><label>Change owner PIN</label><input value="${D.pin}" onchange="D.pin=this.value||'1234';save()"></div>`}
+const it=id=>D.items.find(x=>x.id==id);
+function cu(id,k,f,v){it(id).colors[k][f]=v;save();shop();if(f=="img"||f=="stock")owner()}
+function ca(id){it(id).colors.push({n:"New colour",h:"#cccccc",stock:0,img:""});save();shop();owner()}
+function cd(id,k){const a=it(id).colors;if(a.length>1){a.splice(k,1);sel[id]=0;save();shop();owner()}}
+function cpic(id,k,inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas"),s=Math.min(1,700/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);cu(id,k,"img",c.toDataURL("image/jpeg",.8))};im.src=r.result};r.readAsDataURL(f)}
+function up(id,k,v){D.items.find(x=>x.id==id)[k]=v;save();shop()}
+function newItem(){D.items.unshift({id:Date.now(),name:"New item",price:100,sale:0,stock:5,img:"",colors:[{...PAL[0],stock:5,img:""}]});save();shop();owner()}
+function rm(id){if(!confirmed(id))return}
+function confirmed(id){const b=event.target;if(b.dataset.s){D.items=D.items.filter(x=>x.id!=id);save();shop();owner();return true}b.dataset.s=1;b.textContent="Tap again to delete";return false}
+function pic(id,inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas"),s=Math.min(1,700/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);up(id,"img",c.toDataURL("image/jpeg",.8));owner()};im.src=r.result};r.readAsDataURL(f)}
+
+shop();
+const sp=$("splash");const hide=()=>sp.classList.add("out");sp.onclick=hide;setTimeout(hide,3600);
+</script>
+</body>
+</html>
